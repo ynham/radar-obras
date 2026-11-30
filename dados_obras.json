@@ -1,6 +1,6 @@
 {
   "metadados": {
-    "ultima_atualizacao": "27/11/2026 19:21",
+    "ultima_atualizacao": "30/11/2026 23:08",
     "total_geral": 18,
     "alimentadores": [
       {
@@ -36,6 +36,21 @@
     ]
   },
   "oportunidades": [
+    {
+      "Categoria": "Reforma / Adequação Predial",
+      "Município": "JUÍNA",
+      "Prioritária (Cuiabá/VG)": "NÃO",
+      "Valor Estimado (R$)": 37800.8,
+      "Modalidade": "Dispensa",
+      "Data Publicação": "2026-11-27",
+      "Encerramento Proposta": "2026-12-03 08:00",
+      "Órgão": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO",
+      "Objeto": "Aquisição de materiais de construção e materiais elétricos destinados à reforma e adequação do barracão de implementos agrícolas do setor produtivo do Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso – IFMT - Campus Juína",
+      "Processo": "23195.001079.2026-07",
+      "Link PNCP": "https://pncp.gov.br/app/editais/10784782000150/2026/536",
+      "Origem": "🏛️ Governo / PNCP",
+      "Alimentador": "PNCP / Compras.gov (Governo)"
+    },
     {
       "Categoria": "Construção Civil",
       "Município": "CUIABÁ",
@@ -108,21 +123,6 @@
       "Objeto": "Contratação de empresa especializada em engenharia de construção civil para execução das obras e serviços de reforma pós-incêndio do IFMT – Campus Alta Floresta, compreendendo serviços preliminares, estruturais, alvenaria, cobertura, instalações elétricas, SPDA, acabamentos e pintura, conforme especificações técnicas e projetos.",
       "Processo": "158972-69/2026",
       "Link PNCP": "https://pncp.gov.br/app/editais/10784782000150/2026/503",
-      "Origem": "🏛️ Governo / PNCP",
-      "Alimentador": "PNCP / Compras.gov (Governo)"
-    },
-    {
-      "Categoria": "Construção Civil",
-      "Município": "SINOP",
-      "Prioritária (Cuiabá/VG)": "NÃO",
-      "Valor Estimado (R$)": 7820.0,
-      "Modalidade": "Dispensa",
-      "Data Publicação": "2026-11-13",
-      "Encerramento Proposta": "",
-      "Órgão": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
-      "Objeto": "Contratação emergencial de empresa especializada em serviços de engenharia e construção civil para a execução de remoção de resíduos, reconstituição de alvenaria estrutural/vedação com suporte de concreto armado, recomposição parcial de cobertura e instalação de forro de PVC, visando à reparação imediata dos danos causados por ventos fortes nas instalações da Embrapa Agrossilvipastoril.",
-      "Processo": "21155.001625/2026-42",
-      "Link PNCP": "https://pncp.gov.br/app/editais/00348003000110/2026/1659",
       "Origem": "🏛️ Governo / PNCP",
       "Alimentador": "PNCP / Compras.gov (Governo)"
     },
