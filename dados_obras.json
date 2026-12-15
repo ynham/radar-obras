@@ -1,6 +1,6 @@
 {
   "metadados": {
-    "ultima_atualizacao": "12/12/2026 03:02",
+    "ultima_atualizacao": "15/12/2026 07:22",
     "total_geral": 14,
     "alimentadores": [
       {
@@ -37,6 +37,21 @@
   },
   "oportunidades": [
     {
+      "Categoria": "Reforma / Adequação Predial",
+      "Município": "JUÍNA",
+      "Prioritária (Cuiabá/VG)": "NÃO",
+      "Valor Estimado (R$)": 10738.0,
+      "Modalidade": "Dispensa",
+      "Data Publicação": "2026-12-11",
+      "Encerramento Proposta": "",
+      "Órgão": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO",
+      "Objeto": "Aquisição de materiais de construção e materiais elétricos cujos itens restaram fracassados na Dispensa Eletrônica nº 65/2026, destinados à reforma e adequação do barracão de implementos agrícolas do IFMT – Campus Juína, visando à implantação de salas de aula e laboratórios.",
+      "Processo": "23195.001079.2026-07",
+      "Link PNCP": "https://pncp.gov.br/app/editais/10784782000150/2026/576",
+      "Origem": "🏛️ Governo / PNCP",
+      "Alimentador": "PNCP / Compras.gov (Governo)"
+    },
+    {
       "Categoria": "Serviços de Engenharia Geral",
       "Município": "CUIABÁ",
       "Prioritária (Cuiabá/VG)": "SIM",
@@ -48,21 +63,6 @@
       "Objeto": "Contratação emergencial de empresa especializada em serviço comum de engenharia para a substituição completa da cobertura (reforma do telhado) do prédio do Setor de Tecnologia da Informação (STI) da UFMT – Câmpus Universitário de Sinop, incluindo estrutura metálica, telhamento termoacústico, alvenaria do frontão, recuperação de esquadrias, pintura, SPDA, forro, instalações elétricas, segurança contra incêndio, cabeamento estruturado e serviços complementares, conforme Termo de Referencia 152/2026.",
       "Processo": "23108.098625/2026-48",
       "Link PNCP": "https://pncp.gov.br/app/editais/33004540000100/2026/138",
-      "Origem": "🏛️ Governo / PNCP",
-      "Alimentador": "PNCP / Compras.gov (Governo)"
-    },
-    {
-      "Categoria": "Reforma / Adequação Predial",
-      "Município": "JUÍNA",
-      "Prioritária (Cuiabá/VG)": "NÃO",
-      "Valor Estimado (R$)": 37800.8,
-      "Modalidade": "Dispensa",
-      "Data Publicação": "2026-11-27",
-      "Encerramento Proposta": "2026-12-03 08:00",
-      "Órgão": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO",
-      "Objeto": "Aquisição de materiais de construção e materiais elétricos destinados à reforma e adequação do barracão de implementos agrícolas do setor produtivo do Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso – IFMT - Campus Juína",
-      "Processo": "23195.001079.2026-07",
-      "Link PNCP": "https://pncp.gov.br/app/editais/10784782000150/2026/536",
       "Origem": "🏛️ Governo / PNCP",
       "Alimentador": "PNCP / Compras.gov (Governo)"
     },
