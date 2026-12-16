@@ -1,7 +1,7 @@
 {
   "metadados": {
-    "ultima_atualizacao": "15/12/2026 07:22",
-    "total_geral": 14,
+    "ultima_atualizacao": "16/12/2026 04:39",
+    "total_geral": 15,
     "alimentadores": [
       {
         "id": "pncp",
@@ -9,7 +9,7 @@
         "tipo": "API Governamental Federal e Estadual",
         "status": "Online & Monitorando",
         "frequencia": "Diário (07:00)",
-        "total": 2,
+        "total": 3,
         "url_fonte": "https://pncp.gov.br",
         "descricao": "Monitora licitações abertas de órgãos públicos em Mato Grosso via Lei 14.133."
       },
@@ -36,6 +36,21 @@
     ]
   },
   "oportunidades": [
+    {
+      "Categoria": "Reforma / Adequação Predial",
+      "Município": "PONTES E LACERDA",
+      "Prioritária (Cuiabá/VG)": "NÃO",
+      "Valor Estimado (R$)": 54386.73,
+      "Modalidade": "Dispensa",
+      "Data Publicação": "2026-12-14",
+      "Encerramento Proposta": "",
+      "Órgão": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO",
+      "Objeto": "Contratação emergencial de empresa ou profissional especializado de engenharia civil para realização de inspeção técnica presencial, ensaios necessários e emissão de Parecer Técnico de Avaliação.",
+      "Processo": "158495",
+      "Link PNCP": "https://pncp.gov.br/app/editais/10784782000150/2026/581",
+      "Origem": "🏛️ Governo / PNCP",
+      "Alimentador": "PNCP / Compras.gov (Governo)"
+    },
     {
       "Categoria": "Reforma / Adequação Predial",
       "Município": "JUÍNA",
