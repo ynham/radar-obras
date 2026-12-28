@@ -1,7 +1,7 @@
 {
   "metadados": {
-    "ultima_atualizacao": "25/12/2026 17:04",
-    "total_geral": 15,
+    "ultima_atualizacao": "28/12/2026 20:38",
+    "total_geral": 14,
     "alimentadores": [
       {
         "id": "pncp",
@@ -9,7 +9,7 @@
         "tipo": "API Governamental Federal e Estadual",
         "status": "Online & Monitorando",
         "frequencia": "Diário (07:00)",
-        "total": 3,
+        "total": 2,
         "url_fonte": "https://pncp.gov.br",
         "descricao": "Monitora licitações abertas de órgãos públicos em Mato Grosso via Lei 14.133."
       },
@@ -63,21 +63,6 @@
       "Objeto": "Contratação emergencial de empresa ou profissional especializado de engenharia civil para realização de inspeção técnica presencial, ensaios necessários e emissão de Parecer Técnico de Avaliação.",
       "Processo": "158495",
       "Link PNCP": "https://pncp.gov.br/app/editais/10784782000150/2026/581",
-      "Origem": "🏛️ Governo / PNCP",
-      "Alimentador": "PNCP / Compras.gov (Governo)"
-    },
-    {
-      "Categoria": "Reforma / Adequação Predial",
-      "Município": "JUÍNA",
-      "Prioritária (Cuiabá/VG)": "NÃO",
-      "Valor Estimado (R$)": 10738.0,
-      "Modalidade": "Dispensa",
-      "Data Publicação": "2026-12-11",
-      "Encerramento Proposta": "",
-      "Órgão": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO",
-      "Objeto": "Aquisição de materiais de construção e materiais elétricos cujos itens restaram fracassados na Dispensa Eletrônica nº 65/2026, destinados à reforma e adequação do barracão de implementos agrícolas do IFMT – Campus Juína, visando à implantação de salas de aula e laboratórios.",
-      "Processo": "23195.001079.2026-07",
-      "Link PNCP": "https://pncp.gov.br/app/editais/10784782000150/2026/576",
       "Origem": "🏛️ Governo / PNCP",
       "Alimentador": "PNCP / Compras.gov (Governo)"
     },
