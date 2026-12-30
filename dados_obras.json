@@ -1,7 +1,7 @@
 {
   "metadados": {
-    "ultima_atualizacao": "29/12/2026 17:44",
-    "total_geral": 14,
+    "ultima_atualizacao": "30/12/2026 20:52",
+    "total_geral": 13,
     "alimentadores": [
       {
         "id": "pncp",
@@ -9,7 +9,7 @@
         "tipo": "API Governamental Federal e Estadual",
         "status": "Online & Monitorando",
         "frequencia": "Diário (07:00)",
-        "total": 2,
+        "total": 1,
         "url_fonte": "https://pncp.gov.br",
         "descricao": "Monitora licitações abertas de órgãos públicos em Mato Grosso via Lei 14.133."
       },
@@ -48,21 +48,6 @@
       "Objeto": "Contratação emergencial de empresa especializada em serviços de engenharia e construção civil para a reparação estrutural e reconstituição do Barracão de Guarda de Máquinas da Embrapa Agrossilvipastoril, visando à execução de alvenaria estrutural/vedação com suporte de concreto armado e recuperação de cobertura, para a reparação imediata dos danos causados por intempéries (ventos fortes).",
       "Processo": "21155.001637/2026-77",
       "Link PNCP": "https://pncp.gov.br/app/editais/00348003000110/2026/2090",
-      "Origem": "🏛️ Governo / PNCP",
-      "Alimentador": "PNCP / Compras.gov (Governo)"
-    },
-    {
-      "Categoria": "Reforma / Adequação Predial",
-      "Município": "PONTES E LACERDA",
-      "Prioritária (Cuiabá/VG)": "NÃO",
-      "Valor Estimado (R$)": 54386.73,
-      "Modalidade": "Dispensa",
-      "Data Publicação": "2026-12-14",
-      "Encerramento Proposta": "",
-      "Órgão": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO",
-      "Objeto": "Contratação emergencial de empresa ou profissional especializado de engenharia civil para realização de inspeção técnica presencial, ensaios necessários e emissão de Parecer Técnico de Avaliação.",
-      "Processo": "158495",
-      "Link PNCP": "https://pncp.gov.br/app/editais/10784782000150/2026/581",
       "Origem": "🏛️ Governo / PNCP",
       "Alimentador": "PNCP / Compras.gov (Governo)"
     },
